@@ -1,0 +1,24 @@
+test_correct_pair (test_checker.CopyTests.test_correct_pair) ... ok
+test_corruption_and_insufficient_groups (test_checker.CopyTests.test_corruption_and_insufficient_groups) ... ok
+test_distinct_paths_same_group (test_checker.CopyTests.test_distinct_paths_same_group) ... ok
+test_duplicate_path_refused (test_checker.CopyTests.test_duplicate_path_refused) ... ok
+test_hardlink_does_not_count_twice (test_checker.CopyTests.test_hardlink_does_not_count_twice) ... ok
+test_hardlink_reassignment (test_checker.CopyTests.test_hardlink_reassignment) ... ok
+test_matching_exhaustive_small_graphs (test_checker.CopyTests.test_matching_exhaustive_small_graphs) ... ok
+test_missing_file (test_checker.CopyTests.test_missing_file) ... ok
+test_missing_role (test_checker.CopyTests.test_missing_role) ... ok
+test_same_size_wrong_digest (test_checker.CopyTests.test_same_size_wrong_digest) ... ok
+test_symlink_refused (test_checker.CopyTests.test_symlink_refused) ... ok
+test_traversal_refused (test_checker.CopyTests.test_traversal_refused) ... ok
+test_conflicting_policy_rejected_by_checker (test_manifest.StrictManifestTests.test_conflicting_policy_rejected_by_checker) ... ok
+test_conflicting_policy_rejected_by_demo_before_retrieval (test_manifest.StrictManifestTests.test_conflicting_policy_rejected_by_demo_before_retrieval) ... ok
+test_nested_duplicate_including_escaped_key (test_manifest.StrictManifestTests.test_nested_duplicate_including_escaped_key) ... ok
+test_non_json_constants (test_manifest.StrictManifestTests.test_non_json_constants) ... ok
+test_real_receipts_bound (test_replay.ReplayTests.test_real_receipts_bound) ... ok
+test_swap_intact_receipts_and_summary (test_replay.ReplayTests.test_swap_intact_receipts_and_summary) ... ok
+test_tamper_pack_fails (test_replay.ReplayTests.test_tamper_pack_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 3.814s
+
+OK

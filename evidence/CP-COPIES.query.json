@@ -1,0 +1,36 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"version\":1,\"hits\":[{\"imageId\":\"copyproof\",\"objectId\":\"sha256-1c7cd696f4031461d09c7993734a85234fbdccad810dd6b0c3a876ef47f124bb\",\"kind\":\"chunk\",\"excerpt\":\"source: rules/copies.md\\nlocator: lines 1-3\\n\\n# CP-COPIES — distinct verified copy groups\\nFor each asset in the complete capture role pair, count distinct declared groups with verified byte equality and distinct local file identities. A second pathname for the same device/inode must not raise the count. Multiple files in one group do not raise that group's count. Choose a maximum one-to-one matching of groups to verified file identities so an arbitrary input order cannot discard a valid assignment. Every required asset must reach the manifest's minimum number of groups. A plausible directory label is not proof of separate disks, offsite storage or recoverability; the audit does not authorize deleting an original.\",\"start\":0,\"end\":722,\"stateRoot\":\"sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f\",\"planRoot\":\"sha256-2e9113084a70d3c1c7e6bdc93f7d861487ef6e4da60b0417a01b24e4706ac1c5\",\"resultRoot\":\"sha256-56d03d1ea6cccba79280284eb1544bd76280fbef39685c9822a58c6b02cdf47e\",\"receiptId\":\"qr_2a95ad334c014fdd9333afe9\",\"match\":\"all\"}],\"receipts\":[{\"imageId\":\"copyproof\",\"receiptId\":\"qr_2a95ad334c014fdd9333afe9\",\"stateRoot\":\"sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f\",\"planRoot\":\"sha256-2e9113084a70d3c1c7e6bdc93f7d861487ef6e4da60b0417a01b24e4706ac1c5\",\"resultRoot\":\"sha256-56d03d1ea6cccba79280284eb1544bd76280fbef39685c9822a58c6b02cdf47e\",\"match\":\"all\"}]}"
+    }
+  ],
+  "structuredContent": {
+    "version": 1,
+    "hits": [
+      {
+        "imageId": "copyproof",
+        "objectId": "sha256-1c7cd696f4031461d09c7993734a85234fbdccad810dd6b0c3a876ef47f124bb",
+        "kind": "chunk",
+        "excerpt": "source: rules/copies.md\nlocator: lines 1-3\n\n# CP-COPIES — distinct verified copy groups\nFor each asset in the complete capture role pair, count distinct declared groups with verified byte equality and distinct local file identities. A second pathname for the same device/inode must not raise the count. Multiple files in one group do not raise that group's count. Choose a maximum one-to-one matching of groups to verified file identities so an arbitrary input order cannot discard a valid assignment. Every required asset must reach the manifest's minimum number of groups. A plausible directory label is not proof of separate disks, offsite storage or recoverability; the audit does not authorize deleting an original.",
+        "start": 0,
+        "end": 722,
+        "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f",
+        "planRoot": "sha256-2e9113084a70d3c1c7e6bdc93f7d861487ef6e4da60b0417a01b24e4706ac1c5",
+        "resultRoot": "sha256-56d03d1ea6cccba79280284eb1544bd76280fbef39685c9822a58c6b02cdf47e",
+        "receiptId": "qr_2a95ad334c014fdd9333afe9",
+        "match": "all"
+      }
+    ],
+    "receipts": [
+      {
+        "imageId": "copyproof",
+        "receiptId": "qr_2a95ad334c014fdd9333afe9",
+        "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f",
+        "planRoot": "sha256-2e9113084a70d3c1c7e6bdc93f7d861487ef6e4da60b0417a01b24e4706ac1c5",
+        "resultRoot": "sha256-56d03d1ea6cccba79280284eb1544bd76280fbef39685c9822a58c6b02cdf47e",
+        "match": "all"
+      }
+    ]
+  }
+}

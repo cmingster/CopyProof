@@ -1,0 +1,2 @@
+# CP-PAIR — declared capture role pair
+This is a fictional local delivery contract for a workflow that makes both a RAW and a preview. Each capture has a unique declared capture ID and must have exactly one asset of role RAW and one of role PREVIEW. An omitted or repeated role fails pair completeness; do not infer pairing from names or metadata. The demonstration uses synthetic byte files, not decodable photographs. This does not claim that every photographic workflow requires a preview.

@@ -1,0 +1,135 @@
+{
+  "minimum_copies": 2,
+  "captures": [
+    {
+      "capture": "C01",
+      "checks": {
+        "CP-PAIR": "PASS",
+        "CP-BYTES": "PASS",
+        "CP-COPIES": "PASS"
+      },
+      "assets": [
+        {
+          "role": "RAW",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C01-raw.bin",
+              "status": "verified"
+            },
+            {
+              "group": "backup",
+              "file": "C01-raw.bin",
+              "status": "verified"
+            }
+          ],
+          "verified_groups": [
+            "backup",
+            "primary"
+          ],
+          "bytes_ok": true,
+          "copies_ok": true
+        },
+        {
+          "role": "PREVIEW",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C01-preview.bin",
+              "status": "verified"
+            },
+            {
+              "group": "backup",
+              "file": "C01-preview.bin",
+              "status": "verified"
+            }
+          ],
+          "verified_groups": [
+            "backup",
+            "primary"
+          ],
+          "bytes_ok": true,
+          "copies_ok": true
+        }
+      ]
+    },
+    {
+      "capture": "C02",
+      "checks": {
+        "CP-PAIR": "PASS",
+        "CP-BYTES": "FAIL",
+        "CP-COPIES": "FAIL"
+      },
+      "assets": [
+        {
+          "role": "RAW",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C02-raw.bin",
+              "status": "verified"
+            },
+            {
+              "group": "backup",
+              "file": "C02-raw.bin",
+              "status": "byte count or digest mismatch"
+            }
+          ],
+          "verified_groups": [
+            "primary"
+          ],
+          "bytes_ok": false,
+          "copies_ok": false
+        },
+        {
+          "role": "PREVIEW",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C02-preview.bin",
+              "status": "verified"
+            }
+          ],
+          "verified_groups": [
+            "primary"
+          ],
+          "bytes_ok": true,
+          "copies_ok": false
+        }
+      ]
+    },
+    {
+      "capture": "C03",
+      "checks": {
+        "CP-PAIR": "FAIL",
+        "CP-BYTES": "FAIL",
+        "CP-COPIES": "FAIL"
+      },
+      "assets": [
+        {
+          "role": "RAW",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C03-raw.bin",
+              "status": "verified"
+            },
+            {
+              "group": "backup",
+              "file": "C03-raw.bin",
+              "status": "verified"
+            }
+          ],
+          "verified_groups": [
+            "backup",
+            "primary"
+          ],
+          "bytes_ok": true,
+          "copies_ok": true
+        }
+      ]
+    }
+  ],
+  "ready": false,
+  "limitation": "A trusted declared digest and distinct file objects are checked; group labels do not establish physical independence, offsite storage, or photo authenticity."
+}

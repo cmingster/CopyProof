@@ -1,0 +1,36 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"version\":1,\"hits\":[{\"imageId\":\"copyproof\",\"objectId\":\"sha256-379d17823bb697db222b300b19d427230d8ef6371486e710f0e22549d6d9078b\",\"kind\":\"chunk\",\"excerpt\":\"source: rules/bytes.md\\nlocator: lines 1-3\\n\\n# CP-BYTES — exact copy byte verification\\nFor each declared asset, the manifest supplies an expected SHA-256 digest and byte count from a trusted source. Check each declared file by streaming its bytes and comparing both values. Missing, unreadable, mismatched, nonregular or symbolic-link paths fail. Accept only simple basenames inside declared group directories; reject invalid or repeated copy paths. A repeat hardlink can match the byte contract but never adds a new independent copy. Require a complete role pair and at least one declaration per asset. A digest checks equality to the declared byte string, not photographic authenticity, and a trusted manifest/root is a prerequisite.\",\"start\":0,\"end\":735,\"stateRoot\":\"sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f\",\"planRoot\":\"sha256-b8a4ae6d168559372e4df6d30d946f9261c35ae9fd33567cf59a32557c9b27cd\",\"resultRoot\":\"sha256-cb297448f48698c81e598f26e3d9db936e223103168460db299fb217936e2c0d\",\"receiptId\":\"qr_671db736d64d4c0b86f20654\",\"match\":\"all\"}],\"receipts\":[{\"imageId\":\"copyproof\",\"receiptId\":\"qr_671db736d64d4c0b86f20654\",\"stateRoot\":\"sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f\",\"planRoot\":\"sha256-b8a4ae6d168559372e4df6d30d946f9261c35ae9fd33567cf59a32557c9b27cd\",\"resultRoot\":\"sha256-cb297448f48698c81e598f26e3d9db936e223103168460db299fb217936e2c0d\",\"match\":\"all\"}]}"
+    }
+  ],
+  "structuredContent": {
+    "version": 1,
+    "hits": [
+      {
+        "imageId": "copyproof",
+        "objectId": "sha256-379d17823bb697db222b300b19d427230d8ef6371486e710f0e22549d6d9078b",
+        "kind": "chunk",
+        "excerpt": "source: rules/bytes.md\nlocator: lines 1-3\n\n# CP-BYTES — exact copy byte verification\nFor each declared asset, the manifest supplies an expected SHA-256 digest and byte count from a trusted source. Check each declared file by streaming its bytes and comparing both values. Missing, unreadable, mismatched, nonregular or symbolic-link paths fail. Accept only simple basenames inside declared group directories; reject invalid or repeated copy paths. A repeat hardlink can match the byte contract but never adds a new independent copy. Require a complete role pair and at least one declaration per asset. A digest checks equality to the declared byte string, not photographic authenticity, and a trusted manifest/root is a prerequisite.",
+        "start": 0,
+        "end": 735,
+        "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f",
+        "planRoot": "sha256-b8a4ae6d168559372e4df6d30d946f9261c35ae9fd33567cf59a32557c9b27cd",
+        "resultRoot": "sha256-cb297448f48698c81e598f26e3d9db936e223103168460db299fb217936e2c0d",
+        "receiptId": "qr_671db736d64d4c0b86f20654",
+        "match": "all"
+      }
+    ],
+    "receipts": [
+      {
+        "imageId": "copyproof",
+        "receiptId": "qr_671db736d64d4c0b86f20654",
+        "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f",
+        "planRoot": "sha256-b8a4ae6d168559372e4df6d30d946f9261c35ae9fd33567cf59a32557c9b27cd",
+        "resultRoot": "sha256-cb297448f48698c81e598f26e3d9db936e223103168460db299fb217936e2c0d",
+        "match": "all"
+      }
+    ]
+  }
+}

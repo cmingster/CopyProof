@@ -1,0 +1,95 @@
+{
+  "groups": [
+    "primary",
+    "backup"
+  ],
+  "minimum_copies": 2,
+  "captures": [
+    {
+      "id": "C01",
+      "assets": [
+        {
+          "role": "RAW",
+          "size": 34,
+          "sha256": "38aff23429ea3973c6f683afdc528c0dc77da0bc8fe6e2b9b636fd45f09dd87f",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C01-raw.bin"
+            },
+            {
+              "group": "backup",
+              "file": "C01-raw.bin"
+            }
+          ]
+        },
+        {
+          "role": "PREVIEW",
+          "size": 38,
+          "sha256": "2de7ac8ddf418efef8d79dbfed33be17d5e2c38740d88120ebd3f55f96be2ca8",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C01-preview.bin"
+            },
+            {
+              "group": "backup",
+              "file": "C01-preview.bin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "assets": [
+        {
+          "role": "RAW",
+          "size": 34,
+          "sha256": "9b4ac063b23dda48480357128ebd1588d351e5c36cfa0bdee9d8c10582490703",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C02-raw.bin"
+            },
+            {
+              "group": "backup",
+              "file": "C02-raw.bin"
+            }
+          ]
+        },
+        {
+          "role": "PREVIEW",
+          "size": 38,
+          "sha256": "330db8164ee6dc0aadfff3d987ce406b6b1659acee70c02650495c84cf91cc53",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C02-preview.bin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "assets": [
+        {
+          "role": "RAW",
+          "size": 34,
+          "sha256": "2219097f70a7f2a4c049b188a5a0f20f332351c45462babaa8c2dfd039f7cde9",
+          "copies": [
+            {
+              "group": "primary",
+              "file": "C03-raw.bin"
+            },
+            {
+              "group": "backup",
+              "file": "C03-raw.bin"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

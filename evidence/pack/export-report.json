@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "license": "Apache-2.0",
+  "overrides": [],
+  "confirmations": [],
+  "images": [
+    {
+      "scope": "files",
+      "sha256": "05fe5be2d03cf0888dedeb1e6be77497c597c7a747a54ceff3033fb525fe0571",
+      "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f",
+      "bytes": 5302,
+      "chunks": 3,
+      "path": "/workspace/scratch/dc847dd27a61/code-hunt/knolo-additional/CopyProof/evidence-raw/pack/files.v5"
+    }
+  ],
+  "findings": []
+}

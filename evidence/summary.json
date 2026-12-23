@@ -1,0 +1,26 @@
+{
+  "sha256": "05fe5be2d03cf0888dedeb1e6be77497c597c7a747a54ceff3033fb525fe0571",
+  "queries": {
+    "CP-PAIR": {
+      "query": "declared capture role pair",
+      "receipt_id": "qr_e707fa33709c427aba1f8f54",
+      "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f",
+      "top_hit": "source: rules/pair.md\nlocator: lines 1-3\n\n# CP-PAIR — declared capture role pair\nThis is a fictional local delivery contract for a workflow that makes both a RAW and a preview. Each capture has a unique declared capture ID and must have exactly one asset of role RAW and one of role PREVIEW. An omitted or repeated role fails pair completeness; do not infer pairing from names or metadata. The demonstration uses synthetic byte files, not decodable photographs. This does not claim that every photographic workflow requires a preview.",
+      "receipt_verified": true
+    },
+    "CP-BYTES": {
+      "query": "exact copy byte verification",
+      "receipt_id": "qr_671db736d64d4c0b86f20654",
+      "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f",
+      "top_hit": "source: rules/bytes.md\nlocator: lines 1-3\n\n# CP-BYTES — exact copy byte verification\nFor each declared asset, the manifest supplies an expected SHA-256 digest and byte count from a trusted source. Check each declared file by streaming its bytes and comparing both values. Missing, unreadable, mismatched, nonregular or symbolic-link paths fail. Accept only simple basenames inside declared group directories; reject invalid or repeated copy paths. A repeat hardlink can match the byte contract but never adds a new independent copy. Require a complete role pair and at least one declaration per asset. A digest checks equality to the declared byte string, not photographic authenticity, and a trusted manifest/root is a prerequisite.",
+      "receipt_verified": true
+    },
+    "CP-COPIES": {
+      "query": "distinct verified copy groups",
+      "receipt_id": "qr_2a95ad334c014fdd9333afe9",
+      "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f",
+      "top_hit": "source: rules/copies.md\nlocator: lines 1-3\n\n# CP-COPIES — distinct verified copy groups\nFor each asset in the complete capture role pair, count distinct declared groups with verified byte equality and distinct local file identities. A second pathname for the same device/inode must not raise the count. Multiple files in one group do not raise that group's count. Choose a maximum one-to-one matching of groups to verified file identities so an arbitrary input order cannot discard a valid assignment. Every required asset must reach the manifest's minimum number of groups. A plausible directory label is not proof of separate disks, offsite storage or recoverability; the audit does not authorize deleting an original.",
+      "receipt_verified": true
+    }
+  }
+}

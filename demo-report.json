@@ -1,0 +1,209 @@
+{
+  "preflight": {
+    "minimum_copies": 2,
+    "captures": [
+      {
+        "capture": "C01",
+        "checks": {
+          "CP-PAIR": {
+            "decision": "PASS",
+            "rule_receipt": "CP-PAIR.receipt.json"
+          },
+          "CP-BYTES": {
+            "decision": "PASS",
+            "rule_receipt": "CP-BYTES.receipt.json"
+          },
+          "CP-COPIES": {
+            "decision": "PASS",
+            "rule_receipt": "CP-COPIES.receipt.json"
+          }
+        },
+        "assets": [
+          {
+            "role": "RAW",
+            "copies": [
+              {
+                "group": "primary",
+                "file": "C01-raw.bin",
+                "status": "verified"
+              },
+              {
+                "group": "backup",
+                "file": "C01-raw.bin",
+                "status": "verified"
+              }
+            ],
+            "verified_groups": [
+              "backup",
+              "primary"
+            ],
+            "bytes_ok": true,
+            "copies_ok": true
+          },
+          {
+            "role": "PREVIEW",
+            "copies": [
+              {
+                "group": "primary",
+                "file": "C01-preview.bin",
+                "status": "verified"
+              },
+              {
+                "group": "backup",
+                "file": "C01-preview.bin",
+                "status": "verified"
+              }
+            ],
+            "verified_groups": [
+              "backup",
+              "primary"
+            ],
+            "bytes_ok": true,
+            "copies_ok": true
+          }
+        ]
+      },
+      {
+        "capture": "C02",
+        "checks": {
+          "CP-PAIR": {
+            "decision": "PASS",
+            "rule_receipt": "CP-PAIR.receipt.json"
+          },
+          "CP-BYTES": {
+            "decision": "FAIL",
+            "rule_receipt": "CP-BYTES.receipt.json"
+          },
+          "CP-COPIES": {
+            "decision": "FAIL",
+            "rule_receipt": "CP-COPIES.receipt.json"
+          }
+        },
+        "assets": [
+          {
+            "role": "RAW",
+            "copies": [
+              {
+                "group": "primary",
+                "file": "C02-raw.bin",
+                "status": "verified"
+              },
+              {
+                "group": "backup",
+                "file": "C02-raw.bin",
+                "status": "byte count or digest mismatch"
+              }
+            ],
+            "verified_groups": [
+              "primary"
+            ],
+            "bytes_ok": false,
+            "copies_ok": false
+          },
+          {
+            "role": "PREVIEW",
+            "copies": [
+              {
+                "group": "primary",
+                "file": "C02-preview.bin",
+                "status": "verified"
+              }
+            ],
+            "verified_groups": [
+              "primary"
+            ],
+            "bytes_ok": true,
+            "copies_ok": false
+          }
+        ]
+      },
+      {
+        "capture": "C03",
+        "checks": {
+          "CP-PAIR": {
+            "decision": "FAIL",
+            "rule_receipt": "CP-PAIR.receipt.json"
+          },
+          "CP-BYTES": {
+            "decision": "FAIL",
+            "rule_receipt": "CP-BYTES.receipt.json"
+          },
+          "CP-COPIES": {
+            "decision": "FAIL",
+            "rule_receipt": "CP-COPIES.receipt.json"
+          }
+        },
+        "assets": [
+          {
+            "role": "RAW",
+            "copies": [
+              {
+                "group": "primary",
+                "file": "C03-raw.bin",
+                "status": "verified"
+              },
+              {
+                "group": "backup",
+                "file": "C03-raw.bin",
+                "status": "verified"
+              }
+            ],
+            "verified_groups": [
+              "backup",
+              "primary"
+            ],
+            "bytes_ok": true,
+            "copies_ok": true
+          }
+        ]
+      }
+    ],
+    "ready": false,
+    "limitation": "A trusted declared digest and distinct file objects are checked; group labels do not establish physical independence, offsite storage, or photo authenticity."
+  },
+  "rule_receipts": {
+    "CP-PAIR": {
+      "receipt": "CP-PAIR.receipt.json",
+      "receiptId": "qr_e707fa33709c427aba1f8f54",
+      "rule_source": "rules/pair.md",
+      "rule_object_id": "sha256-91b0f156432f0b48e89165b5438c7fe40864aaabde2e634ecbc969c0b3fd14a8",
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-36c10405b7793787f51467bce7fb5af2633bc17ab6b618af5f5aaaee9c6bd011",
+        "pack": {
+          "byteSha256": "05fe5be2d03cf0888dedeb1e6be77497c597c7a747a54ceff3033fb525fe0571",
+          "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f"
+        }
+      }
+    },
+    "CP-BYTES": {
+      "receipt": "CP-BYTES.receipt.json",
+      "receiptId": "qr_671db736d64d4c0b86f20654",
+      "rule_source": "rules/bytes.md",
+      "rule_object_id": "sha256-379d17823bb697db222b300b19d427230d8ef6371486e710f0e22549d6d9078b",
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-48eaa187d4c4a6f76e34915d73788dabfabcaee51b01417e3214ae624d807107",
+        "pack": {
+          "byteSha256": "05fe5be2d03cf0888dedeb1e6be77497c597c7a747a54ceff3033fb525fe0571",
+          "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f"
+        }
+      }
+    },
+    "CP-COPIES": {
+      "receipt": "CP-COPIES.receipt.json",
+      "receiptId": "qr_2a95ad334c014fdd9333afe9",
+      "rule_source": "rules/copies.md",
+      "rule_object_id": "sha256-1c7cd696f4031461d09c7993734a85234fbdccad810dd6b0c3a876ef47f124bb",
+      "citation": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-b39ecd6b4fe034a80799a9793dc9d3c36110794956359fef8d8c1f4c895f4108",
+        "pack": {
+          "byteSha256": "05fe5be2d03cf0888dedeb1e6be77497c597c7a747a54ceff3033fb525fe0571",
+          "stateRoot": "sha256-6dc10311f0b26da529f2df472dd4aeffe2a8ab394d2e9e2b2802ad8b64003b0f"
+        }
+      }
+    }
+  },
+  "limitation": "The receipt verifies retrieval of rule text, not the truth or correctness of the decision."
+}
